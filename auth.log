@@ -1,0 +1,513 @@
+Jan 15 00:23:00 prod-server-01 sshd[8314]: Accepted password for ubuntu from 192.168.1.17 port 54299 ssh2
+Jan 15 00:30:00 prod-server-01 sshd[18870]: Accepted password for ubuntu from 192.168.1.57 port 52174 ssh2
+Jan 15 00:30:00 prod-server-01 sshd[8874]: Failed password for invalid user mysql from 185.194.105.126 port 54843 ssh2
+Jan 15 00:35:00 prod-server-01 sshd[8164]: Failed password for backup from 192.168.1.47 port 31041 ssh2
+Jan 15 00:35:06 prod-server-01 sshd[17559]: Accepted password for backup from 192.168.1.47 port 31041 ssh2
+Jan 15 00:57:00 prod-server-01 sshd[18856]: Accepted password for admin from 192.168.1.11 port 53462 ssh2
+Jan 15 01:13:00 prod-server-01 sshd[29485]: Accepted password for backup from 192.168.1.24 port 49309 ssh2
+Jan 15 01:16:00 prod-server-01 sshd[10105]: Accepted password for admin from 192.168.1.58 port 52876 ssh2
+Jan 15 01:23:00 prod-server-01 sshd[4169]: Failed password for deploy from 192.168.1.23 port 33349 ssh2
+Jan 15 01:23:08 prod-server-01 sshd[28770]: Accepted password for deploy from 192.168.1.23 port 33349 ssh2
+Jan 15 01:29:00 prod-server-01 sshd[26982]: Failed password for invalid user guest from 185.131.166.183 port 44685 ssh2
+Jan 15 01:37:00 prod-server-01 sshd[16054]: Failed password for deploy from 192.168.1.48 port 56447 ssh2
+Jan 15 01:37:11 prod-server-01 sshd[5090]: Accepted password for deploy from 192.168.1.48 port 56447 ssh2
+Jan 15 01:45:00 prod-server-01 sshd[8972]: Failed password for invalid user www-data from 185.33.76.57 port 52668 ssh2
+Jan 15 01:52:00 prod-server-01 sshd[29236]: Accepted password for deploy from 192.168.1.15 port 57177 ssh2
+Jan 15 02:06:00 prod-server-01 sshd[22668]: Failed password for admin from 192.168.1.46 port 53087 ssh2
+Jan 15 02:06:06 prod-server-01 sshd[26331]: Accepted password for admin from 192.168.1.46 port 53087 ssh2
+Jan 15 02:18:00 prod-server-01 sshd[10108]: Failed password for admin from 192.168.1.15 port 58392 ssh2
+Jan 15 02:18:10 prod-server-01 sshd[21830]: Accepted password for admin from 192.168.1.15 port 58392 ssh2
+Jan 15 02:19:00 prod-server-01 sshd[18397]: Failed password for invalid user guest from 185.179.149.95 port 48136 ssh2
+Jan 15 02:32:00 prod-server-01 sshd[9748]: Failed password for deploy from 192.168.1.20 port 41641 ssh2
+Jan 15 02:32:14 prod-server-01 sshd[23398]: Accepted password for deploy from 192.168.1.20 port 41641 ssh2
+Jan 15 02:55:00 prod-server-01 sshd[6354]: Accepted password for admin from 192.168.1.14 port 47502 ssh2
+Jan 15 02:56:00 prod-server-01 sshd[24031]: Failed password for invalid user postgres from 185.118.191.141 port 41528 ssh2
+Jan 15 03:10:04 prod-server-01 sshd[28571]: Failed password for invalid user admin from 203.0.113.77 port 43681 ssh2
+Jan 15 03:10:05 prod-server-01 sshd[22224]: Failed password for invalid user guest from 203.0.113.77 port 41924 ssh2
+Jan 15 03:10:07 prod-server-01 sshd[10563]: Failed password for invalid user guest from 203.0.113.77 port 51740 ssh2
+Jan 15 03:10:12 prod-server-01 sshd[14614]: Failed password for invalid user jenkins from 203.0.113.77 port 44479 ssh2
+Jan 15 03:10:16 prod-server-01 sshd[15967]: Failed password for invalid user guest from 203.0.113.77 port 43993 ssh2
+Jan 15 03:10:21 prod-server-01 sshd[7245]: Failed password for invalid user test from 203.0.113.77 port 46284 ssh2
+Jan 15 03:10:26 prod-server-01 sshd[29813]: Failed password for invalid user mysql from 203.0.113.77 port 52227 ssh2
+Jan 15 03:10:28 prod-server-01 sshd[10052]: Failed password for invalid user ftpuser from 203.0.113.77 port 41143 ssh2
+Jan 15 03:10:32 prod-server-01 sshd[17637]: Failed password for invalid user postgres from 203.0.113.77 port 52905 ssh2
+Jan 15 03:10:35 prod-server-01 sshd[10268]: Failed password for invalid user ftpuser from 203.0.113.77 port 40042 ssh2
+Jan 15 03:10:38 prod-server-01 sshd[20002]: Failed password for invalid user ftpuser from 203.0.113.77 port 49616 ssh2
+Jan 15 03:10:42 prod-server-01 sshd[15632]: Failed password for invalid user ftpuser from 203.0.113.77 port 42434 ssh2
+Jan 15 03:10:47 prod-server-01 sshd[11893]: Failed password for invalid user guest from 203.0.113.77 port 45654 ssh2
+Jan 15 03:10:52 prod-server-01 sshd[13360]: Failed password for invalid user git from 203.0.113.77 port 48903 ssh2
+Jan 15 03:10:56 prod-server-01 sshd[7181]: Failed password for invalid user postgres from 203.0.113.77 port 54247 ssh2
+Jan 15 03:10:58 prod-server-01 sshd[8653]: Failed password for invalid user backup from 203.0.113.77 port 46274 ssh2
+Jan 15 03:11:02 prod-server-01 sshd[25402]: Failed password for invalid user root from 203.0.113.77 port 45213 ssh2
+Jan 15 03:11:06 prod-server-01 sshd[27588]: Failed password for invalid user jenkins from 203.0.113.77 port 54965 ssh2
+Jan 15 03:11:10 prod-server-01 sshd[26965]: Failed password for invalid user www-data from 203.0.113.77 port 50873 ssh2
+Jan 15 03:11:12 prod-server-01 sshd[5136]: Failed password for invalid user guest from 203.0.113.77 port 40606 ssh2
+Jan 15 03:11:17 prod-server-01 sshd[29498]: Failed password for invalid user backup from 203.0.113.77 port 45439 ssh2
+Jan 15 03:11:18 prod-server-01 sshd[15427]: Failed password for invalid user ftpuser from 203.0.113.77 port 53845 ssh2
+Jan 15 03:11:19 prod-server-01 sshd[15972]: Failed password for invalid user mysql from 203.0.113.77 port 54916 ssh2
+Jan 15 03:11:20 prod-server-01 sshd[14434]: Failed password for invalid user jenkins from 203.0.113.77 port 42361 ssh2
+Jan 15 03:11:22 prod-server-01 sshd[26609]: Failed password for invalid user admin from 203.0.113.77 port 47692 ssh2
+Jan 15 03:11:25 prod-server-01 sshd[23698]: Failed password for invalid user postgres from 203.0.113.77 port 50211 ssh2
+Jan 15 03:11:29 prod-server-01 sshd[28910]: Failed password for invalid user deploy from 203.0.113.77 port 41315 ssh2
+Jan 15 03:11:32 prod-server-01 sshd[29158]: Failed password for invalid user ftpuser from 203.0.113.77 port 51048 ssh2
+Jan 15 03:11:37 prod-server-01 sshd[21538]: Failed password for invalid user www-data from 203.0.113.77 port 45188 ssh2
+Jan 15 03:11:41 prod-server-01 sshd[2176]: Failed password for invalid user ftpuser from 203.0.113.77 port 48864 ssh2
+Jan 15 03:11:46 prod-server-01 sshd[21681]: Failed password for invalid user admin from 203.0.113.77 port 43846 ssh2
+Jan 15 03:11:49 prod-server-01 sshd[3961]: Failed password for invalid user ubuntu from 203.0.113.77 port 52235 ssh2
+Jan 15 03:11:53 prod-server-01 sshd[21766]: Failed password for invalid user admin from 203.0.113.77 port 52457 ssh2
+Jan 15 03:11:54 prod-server-01 sshd[23741]: Failed password for invalid user guest from 203.0.113.77 port 42725 ssh2
+Jan 15 03:11:57 prod-server-01 sshd[11629]: Failed password for invalid user root from 203.0.113.77 port 40753 ssh2
+Jan 15 03:11:58 prod-server-01 sshd[13282]: Failed password for invalid user oracle from 203.0.113.77 port 45873 ssh2
+Jan 15 03:12:00 prod-server-01 sshd[8196]: Accepted password for deploy from 192.168.1.34 port 50971 ssh2
+Jan 15 03:12:02 prod-server-01 sshd[18405]: Failed password for invalid user test from 203.0.113.77 port 44000 ssh2
+Jan 15 03:12:06 prod-server-01 sshd[26969]: Failed password for invalid user backup from 203.0.113.77 port 51170 ssh2
+Jan 15 03:12:08 prod-server-01 sshd[3587]: Failed password for invalid user test from 203.0.113.77 port 42868 ssh2
+Jan 15 03:12:13 prod-server-01 sshd[21306]: Failed password for invalid user ftpuser from 203.0.113.77 port 46267 ssh2
+Jan 15 03:36:00 prod-server-01 sshd[27379]: Accepted password for ubuntu from 192.168.1.30 port 37505 ssh2
+Jan 15 03:40:00 prod-server-01 sshd[24635]: Failed password for invalid user ubuntu from 185.79.79.65 port 33953 ssh2
+Jan 15 03:49:00 prod-server-01 sshd[19585]: Failed password for deploy from 192.168.1.35 port 32168 ssh2
+Jan 15 03:49:14 prod-server-01 sshd[11311]: Accepted password for deploy from 192.168.1.35 port 32168 ssh2
+Jan 15 03:58:00 prod-server-01 sshd[22064]: Accepted password for backup from 192.168.1.51 port 42964 ssh2
+Jan 15 04:07:00 prod-server-01 sshd[23615]: Failed password for invalid user mysql from 185.90.31.191 port 54975 ssh2
+Jan 15 04:15:00 prod-server-01 sshd[19394]: Failed password for deploy from 192.168.1.19 port 34575 ssh2
+Jan 15 04:15:11 prod-server-01 sshd[9609]: Accepted password for deploy from 192.168.1.19 port 34575 ssh2
+Jan 15 04:33:00 prod-server-01 sshd[24743]: Failed password for invalid user guest from 185.59.56.190 port 39060 ssh2
+Jan 15 04:36:00 prod-server-01 sshd[5532]: Failed password for backup from 192.168.1.37 port 41861 ssh2
+Jan 15 04:36:11 prod-server-01 sshd[17171]: Accepted password for backup from 192.168.1.37 port 41861 ssh2
+Jan 15 04:41:00 prod-server-01 sshd[21560]: Failed password for ubuntu from 192.168.1.58 port 58216 ssh2
+Jan 15 04:41:05 prod-server-01 sshd[26954]: Accepted password for ubuntu from 192.168.1.58 port 58216 ssh2
+Jan 15 05:05:00 prod-server-01 sshd[16337]: Accepted password for ubuntu from 192.168.1.37 port 42608 ssh2
+Jan 15 05:24:00 prod-server-01 sshd[23338]: Accepted password for ubuntu from 192.168.1.26 port 52291 ssh2
+Jan 15 05:25:00 prod-server-01 sshd[28283]: Failed password for invalid user oracle from 185.204.135.153 port 33294 ssh2
+Jan 15 05:44:00 prod-server-01 sshd[4655]: Accepted password for deploy from 192.168.1.58 port 55185 ssh2
+Jan 15 05:52:00 prod-server-01 sshd[1463]: Failed password for invalid user test from 185.85.59.93 port 39904 ssh2
+Jan 15 05:56:00 prod-server-01 sshd[24661]: Failed password for admin from 192.168.1.37 port 44867 ssh2
+Jan 15 05:56:14 prod-server-01 sshd[9630]: Accepted password for admin from 192.168.1.37 port 44867 ssh2
+Jan 15 06:15:00 prod-server-01 sshd[29525]: Accepted password for admin from 192.168.1.58 port 46635 ssh2
+Jan 15 06:20:00 prod-server-01 sshd[19699]: Failed password for admin from 45.38.73.174 port 42882 ssh2
+Jan 15 06:20:02 prod-server-01 sshd[29249]: Failed password for admin from 45.153.144.85 port 37551 ssh2
+Jan 15 06:20:02 prod-server-01 sshd[27257]: Failed password for admin from 45.100.224.171 port 40631 ssh2
+Jan 15 06:20:05 prod-server-01 sshd[15398]: Failed password for root from 45.226.144.250 port 49344 ssh2
+Jan 15 06:20:08 prod-server-01 sshd[21689]: Failed password for admin from 45.133.58.217 port 49490 ssh2
+Jan 15 06:20:09 prod-server-01 sshd[15294]: Failed password for admin from 45.153.144.85 port 36386 ssh2
+Jan 15 06:20:09 prod-server-01 sshd[17615]: Failed password for root from 45.152.95.30 port 54466 ssh2
+Jan 15 06:20:10 prod-server-01 sshd[1923]: Failed password for admin from 45.50.194.159 port 42357 ssh2
+Jan 15 06:20:11 prod-server-01 sshd[29987]: Failed password for root from 45.236.14.40 port 49782 ssh2
+Jan 15 06:20:13 prod-server-01 sshd[17533]: Failed password for admin from 45.67.207.110 port 37763 ssh2
+Jan 15 06:20:16 prod-server-01 sshd[19314]: Failed password for root from 45.56.70.180 port 45144 ssh2
+Jan 15 06:20:17 prod-server-01 sshd[10692]: Failed password for root from 45.56.223.37 port 37528 ssh2
+Jan 15 06:20:18 prod-server-01 sshd[10400]: Failed password for root from 45.22.173.21 port 36255 ssh2
+Jan 15 06:20:22 prod-server-01 sshd[18451]: Failed password for root from 45.25.151.245 port 47458 ssh2
+Jan 15 06:20:22 prod-server-01 sshd[6804]: Failed password for root from 45.36.148.130 port 37469 ssh2
+Jan 15 06:20:27 prod-server-01 sshd[10484]: Failed password for root from 45.217.34.143 port 43372 ssh2
+Jan 15 06:20:27 prod-server-01 sshd[24830]: Failed password for root from 45.118.125.156 port 52983 ssh2
+Jan 15 06:20:30 prod-server-01 sshd[9387]: Failed password for root from 45.163.80.91 port 39798 ssh2
+Jan 15 06:20:30 prod-server-01 sshd[2564]: Failed password for admin from 45.123.107.70 port 38992 ssh2
+Jan 15 06:20:30 prod-server-01 sshd[3058]: Failed password for admin from 45.123.107.70 port 49978 ssh2
+Jan 15 06:20:34 prod-server-01 sshd[5828]: Failed password for admin from 45.155.153.22 port 51821 ssh2
+Jan 15 06:20:36 prod-server-01 sshd[18498]: Failed password for admin from 45.33.192.136 port 42667 ssh2
+Jan 15 06:20:38 prod-server-01 sshd[2840]: Failed password for admin from 45.133.58.217 port 54379 ssh2
+Jan 15 06:20:39 prod-server-01 sshd[13053]: Failed password for admin from 45.65.97.108 port 41357 ssh2
+Jan 15 06:20:41 prod-server-01 sshd[17298]: Failed password for root from 45.217.34.143 port 35253 ssh2
+Jan 15 06:20:42 prod-server-01 sshd[17727]: Failed password for root from 45.232.235.185 port 37502 ssh2
+Jan 15 06:20:42 prod-server-01 sshd[22745]: Failed password for root from 45.247.169.213 port 54095 ssh2
+Jan 15 06:20:44 prod-server-01 sshd[2745]: Failed password for root from 45.236.14.40 port 48595 ssh2
+Jan 15 06:20:46 prod-server-01 sshd[13694]: Failed password for admin from 45.206.210.160 port 44269 ssh2
+Jan 15 06:20:46 prod-server-01 sshd[8018]: Failed password for admin from 45.96.90.2 port 40906 ssh2
+Jan 15 06:20:46 prod-server-01 sshd[21007]: Failed password for root from 45.33.192.136 port 49555 ssh2
+Jan 15 06:20:48 prod-server-01 sshd[22958]: Failed password for admin from 45.56.70.180 port 39187 ssh2
+Jan 15 06:20:49 prod-server-01 sshd[19163]: Failed password for admin from 45.152.95.30 port 54016 ssh2
+Jan 15 06:20:50 prod-server-01 sshd[7698]: Failed password for root from 45.200.190.96 port 35251 ssh2
+Jan 15 06:20:53 prod-server-01 sshd[18153]: Failed password for root from 45.38.73.174 port 37805 ssh2
+Jan 15 06:20:57 prod-server-01 sshd[13082]: Failed password for root from 45.37.90.217 port 36864 ssh2
+Jan 15 06:20:57 prod-server-01 sshd[20824]: Failed password for root from 45.205.72.147 port 45535 ssh2
+Jan 15 06:20:59 prod-server-01 sshd[22069]: Failed password for admin from 45.64.40.169 port 53497 ssh2
+Jan 15 06:20:59 prod-server-01 sshd[17479]: Failed password for admin from 45.126.88.41 port 47513 ssh2
+Jan 15 06:21:04 prod-server-01 sshd[16130]: Failed password for root from 45.37.90.217 port 45171 ssh2
+Jan 15 06:21:04 prod-server-01 sshd[15762]: Failed password for root from 45.67.207.110 port 37027 ssh2
+Jan 15 06:21:04 prod-server-01 sshd[29717]: Failed password for root from 45.154.169.103 port 46035 ssh2
+Jan 15 06:21:04 prod-server-01 sshd[13653]: Failed password for admin from 45.50.194.159 port 42725 ssh2
+Jan 15 06:21:07 prod-server-01 sshd[8225]: Failed password for admin from 45.200.190.96 port 36488 ssh2
+Jan 15 06:21:07 prod-server-01 sshd[12504]: Failed password for root from 45.23.248.74 port 46448 ssh2
+Jan 15 06:21:07 prod-server-01 sshd[27767]: Failed password for admin from 45.126.88.41 port 40310 ssh2
+Jan 15 06:21:11 prod-server-01 sshd[9257]: Failed password for admin from 45.152.7.156 port 44310 ssh2
+Jan 15 06:21:13 prod-server-01 sshd[14252]: Failed password for admin from 45.181.32.106 port 53789 ssh2
+Jan 15 06:21:15 prod-server-01 sshd[3577]: Failed password for admin from 45.250.193.109 port 52169 ssh2
+Jan 15 06:21:16 prod-server-01 sshd[6316]: Failed password for admin from 45.27.37.190 port 40054 ssh2
+Jan 15 06:21:17 prod-server-01 sshd[26433]: Failed password for admin from 45.118.125.156 port 38643 ssh2
+Jan 15 06:21:18 prod-server-01 sshd[1622]: Failed password for root from 45.79.114.170 port 37596 ssh2
+Jan 15 06:21:19 prod-server-01 sshd[3887]: Failed password for admin from 45.100.224.171 port 46857 ssh2
+Jan 15 06:21:20 prod-server-01 sshd[10544]: Failed password for root from 45.39.89.111 port 39704 ssh2
+Jan 15 06:21:21 prod-server-01 sshd[5946]: Failed password for admin from 45.64.40.169 port 45359 ssh2
+Jan 15 06:21:22 prod-server-01 sshd[12856]: Failed password for admin from 45.205.80.236 port 51662 ssh2
+Jan 15 06:21:29 prod-server-01 sshd[15699]: Failed password for root from 45.79.114.170 port 50371 ssh2
+Jan 15 06:21:30 prod-server-01 sshd[19308]: Failed password for root from 45.25.151.245 port 51392 ssh2
+Jan 15 06:21:30 prod-server-01 sshd[4774]: Failed password for admin from 45.181.32.106 port 44486 ssh2
+Jan 15 06:21:31 prod-server-01 sshd[3748]: Failed password for root from 45.93.199.242 port 44340 ssh2
+Jan 15 06:21:38 prod-server-01 sshd[8423]: Failed password for admin from 45.56.223.37 port 41291 ssh2
+Jan 15 06:21:39 prod-server-01 sshd[2715]: Failed password for admin from 45.167.173.165 port 54591 ssh2
+Jan 15 06:21:41 prod-server-01 sshd[11803]: Failed password for admin from 45.167.173.165 port 37159 ssh2
+Jan 15 06:21:42 prod-server-01 sshd[2709]: Failed password for root from 45.104.80.185 port 43192 ssh2
+Jan 15 06:21:46 prod-server-01 sshd[2431]: Failed password for root from 45.172.249.8 port 49341 ssh2
+Jan 15 06:21:47 prod-server-01 sshd[18565]: Failed password for admin from 45.65.194.132 port 54553 ssh2
+Jan 15 06:21:48 prod-server-01 sshd[15276]: Failed password for root from 45.250.193.109 port 42972 ssh2
+Jan 15 06:21:51 prod-server-01 sshd[8260]: Failed password for admin from 45.232.235.185 port 46125 ssh2
+Jan 15 06:21:51 prod-server-01 sshd[4361]: Failed password for admin from 45.93.199.242 port 53171 ssh2
+Jan 15 06:21:57 prod-server-01 sshd[22497]: Failed password for admin from 45.187.69.8 port 45165 ssh2
+Jan 15 06:21:59 prod-server-01 sshd[26931]: Failed password for root from 45.22.173.21 port 45986 ssh2
+Jan 15 06:38:00 prod-server-01 sshd[6293]: Accepted password for admin from 192.168.1.29 port 35008 ssh2
+Jan 15 06:52:00 prod-server-01 sshd[19132]: Failed password for invalid user root from 185.146.33.71 port 31786 ssh2
+Jan 15 06:58:00 prod-server-01 sshd[1638]: Accepted password for ubuntu from 192.168.1.59 port 49626 ssh2
+Jan 15 07:04:00 prod-server-01 sshd[29770]: Failed password for deploy from 192.168.1.33 port 37846 ssh2
+Jan 15 07:04:12 prod-server-01 sshd[3580]: Accepted password for deploy from 192.168.1.33 port 37846 ssh2
+Jan 15 07:09:00 prod-server-01 sshd[25923]: Failed password for backup from 192.168.1.56 port 56739 ssh2
+Jan 15 07:09:11 prod-server-01 sshd[26094]: Accepted password for backup from 192.168.1.56 port 56739 ssh2
+Jan 15 07:16:00 prod-server-01 sshd[18290]: Failed password for backup from 192.168.1.18 port 48015 ssh2
+Jan 15 07:16:12 prod-server-01 sshd[14865]: Accepted password for backup from 192.168.1.18 port 48015 ssh2
+Jan 15 07:25:00 prod-server-01 sshd[23009]: Accepted password for admin from 192.168.1.44 port 53361 ssh2
+Jan 15 07:25:00 prod-server-01 sshd[25667]: Failed password for invalid user deploy from 185.188.242.33 port 58457 ssh2
+Jan 15 07:48:00 prod-server-01 sshd[4965]: Accepted password for backup from 192.168.1.33 port 59478 ssh2
+Jan 15 07:58:00 prod-server-01 sshd[19150]: Failed password for ubuntu from 192.168.1.24 port 41078 ssh2
+Jan 15 07:58:06 prod-server-01 sshd[20282]: Accepted password for ubuntu from 192.168.1.24 port 41078 ssh2
+Jan 15 08:08:00 prod-server-01 sshd[8501]: Accepted password for ubuntu from 192.168.1.10 port 53194 ssh2
+Jan 15 08:11:00 prod-server-01 sshd[16381]: Failed password for invalid user backup from 185.36.224.4 port 39317 ssh2
+Jan 15 08:13:00 prod-server-01 sshd[10125]: Accepted password for deploy from 192.168.1.12 port 32321 ssh2
+Jan 15 08:37:00 prod-server-01 sshd[29913]: Failed password for admin from 192.168.1.41 port 47669 ssh2
+Jan 15 08:37:12 prod-server-01 sshd[19881]: Accepted password for admin from 192.168.1.41 port 47669 ssh2
+Jan 15 08:55:00 prod-server-01 sshd[4090]: Accepted password for backup from 192.168.1.25 port 56460 ssh2
+Jan 15 08:56:00 prod-server-01 sshd[29236]: Failed password for invalid user root from 185.122.88.48 port 38273 ssh2
+Jan 15 09:01:00 prod-server-01 sshd[16303]: Accepted password for backup from 192.168.1.52 port 41609 ssh2
+Jan 15 09:05:00 prod-server-01 sshd[12118]: Accepted password for ubuntu from 192.168.1.53 port 31986 ssh2
+Jan 15 09:11:00 prod-server-01 sshd[5593]: Accepted password for admin from 192.168.1.25 port 36232 ssh2
+Jan 15 09:27:00 prod-server-01 sshd[3470]: Failed password for deploy from 192.168.1.21 port 45159 ssh2
+Jan 15 09:27:10 prod-server-01 sshd[27477]: Accepted password for deploy from 192.168.1.21 port 45159 ssh2
+Jan 15 09:41:00 prod-server-01 sshd[3427]: Failed password for invalid user www-data from 185.39.211.17 port 46113 ssh2
+Jan 15 09:47:00 prod-server-01 sshd[28394]: Accepted password for ubuntu from 192.168.1.16 port 51369 ssh2
+Jan 15 09:50:00 prod-server-01 sshd[16773]: Accepted password for admin from 192.168.1.15 port 35449 ssh2
+Jan 15 09:59:00 prod-server-01 sshd[13793]: Accepted password for ubuntu from 192.168.1.35 port 35394 ssh2
+Jan 15 10:10:00 prod-server-01 sshd[24937]: Accepted password for deploy from 192.168.1.39 port 43861 ssh2
+Jan 15 10:30:00 prod-server-01 sshd[8133]: Failed password for backup from 192.168.1.52 port 35072 ssh2
+Jan 15 10:30:03 prod-server-01 sshd[19978]: Accepted password for backup from 192.168.1.52 port 35072 ssh2
+Jan 15 10:32:00 prod-server-01 sshd[27579]: Failed password for invalid user test from 185.171.176.14 port 34888 ssh2
+Jan 15 10:50:00 prod-server-01 sshd[16623]: Failed password for deploy from 192.168.1.13 port 31873 ssh2
+Jan 15 10:50:11 prod-server-01 sshd[28941]: Accepted password for deploy from 192.168.1.13 port 31873 ssh2
+Jan 15 11:09:00 prod-server-01 sshd[7089]: Failed password for ubuntu from 192.168.1.20 port 46640 ssh2
+Jan 15 11:09:04 prod-server-01 sshd[20498]: Accepted password for ubuntu from 192.168.1.20 port 46640 ssh2
+Jan 15 11:14:00 prod-server-01 sshd[19667]: Failed password for admin from 192.168.1.53 port 43230 ssh2
+Jan 15 11:14:06 prod-server-01 sshd[19970]: Accepted password for admin from 192.168.1.53 port 43230 ssh2
+Jan 15 11:23:00 prod-server-01 sshd[26049]: Failed password for invalid user admin from 185.87.22.64 port 48286 ssh2
+Jan 15 11:30:08 prod-server-01 sshd[6750]: Failed password for admin from 91.203.5.42 port 43164 ssh2
+Jan 15 11:30:14 prod-server-01 sshd[28098]: Failed password for admin from 91.203.5.42 port 46643 ssh2
+Jan 15 11:30:19 prod-server-01 sshd[11745]: Failed password for admin from 91.203.5.42 port 48442 ssh2
+Jan 15 11:30:21 prod-server-01 sshd[22930]: Failed password for admin from 91.203.5.42 port 46567 ssh2
+Jan 15 11:30:23 prod-server-01 sshd[5607]: Failed password for admin from 91.203.5.42 port 43027 ssh2
+Jan 15 11:30:28 prod-server-01 sshd[9128]: Failed password for admin from 91.203.5.42 port 45301 ssh2
+Jan 15 11:30:30 prod-server-01 sshd[13568]: Failed password for admin from 91.203.5.42 port 44272 ssh2
+Jan 15 11:30:33 prod-server-01 sshd[25699]: Failed password for admin from 91.203.5.42 port 47319 ssh2
+Jan 15 11:36:00 prod-server-01 sshd[19521]: Accepted password for ubuntu from 192.168.1.12 port 43737 ssh2
+Jan 15 11:55:00 prod-server-01 sshd[11295]: Accepted password for deploy from 192.168.1.30 port 36693 ssh2
+Jan 15 12:04:00 prod-server-01 sshd[26417]: Failed password for invalid user backup from 185.165.153.203 port 37395 ssh2
+Jan 15 12:05:00 prod-server-01 sshd[10830]: Accepted password for backup from 192.168.1.26 port 34288 ssh2
+Jan 15 12:22:00 prod-server-01 sshd[19448]: Accepted password for ubuntu from 192.168.1.30 port 30305 ssh2
+Jan 15 12:28:00 prod-server-01 sshd[12436]: Accepted password for admin from 192.168.1.14 port 46576 ssh2
+Jan 15 12:33:00 prod-server-01 sshd[28320]: Failed password for deploy from 192.168.1.25 port 39338 ssh2
+Jan 15 12:33:11 prod-server-01 sshd[24053]: Accepted password for deploy from 192.168.1.25 port 39338 ssh2
+Jan 15 12:45:00 prod-server-01 sshd[10810]: Accepted password for ubuntu from 192.168.1.49 port 51884 ssh2
+Jan 15 12:52:00 prod-server-01 sshd[29185]: Failed password for invalid user guest from 185.107.116.233 port 39743 ssh2
+Jan 15 13:09:00 prod-server-01 sshd[4507]: Failed password for admin from 192.168.1.16 port 38666 ssh2
+Jan 15 13:09:14 prod-server-01 sshd[19128]: Accepted password for admin from 192.168.1.16 port 38666 ssh2
+Jan 15 13:16:00 prod-server-01 sshd[12235]: Failed password for deploy from 192.168.1.27 port 49819 ssh2
+Jan 15 13:16:06 prod-server-01 sshd[23527]: Accepted password for deploy from 192.168.1.27 port 49819 ssh2
+Jan 15 13:39:00 prod-server-01 sshd[28725]: Accepted password for backup from 192.168.1.26 port 38228 ssh2
+Jan 15 13:43:00 prod-server-01 sshd[1116]: Accepted password for backup from 192.168.1.15 port 57176 ssh2
+Jan 15 13:44:00 prod-server-01 sshd[20976]: Failed password for invalid user backup from 185.119.79.146 port 31973 ssh2
+Jan 15 13:56:00 prod-server-01 sshd[6294]: Accepted password for admin from 192.168.1.59 port 50876 ssh2
+Jan 15 14:05:00 prod-server-01 sshd[22640]: Failed password for invalid user ubuntu from 185.205.54.161 port 38671 ssh2
+Jan 15 14:13:00 prod-server-01 sshd[3465]: Failed password for backup from 192.168.1.45 port 48379 ssh2
+Jan 15 14:13:14 prod-server-01 sshd[5884]: Accepted password for backup from 192.168.1.45 port 48379 ssh2
+Jan 15 14:25:00 prod-server-01 sshd[6129]: Failed password for invalid user mysql from 185.50.62.45 port 32459 ssh2
+Jan 15 14:33:00 prod-server-01 sshd[15083]: Accepted password for deploy from 192.168.1.12 port 49087 ssh2
+Jan 15 14:40:00 prod-server-01 sshd[27087]: Accepted password for deploy from 192.168.1.12 port 41948 ssh2
+Jan 15 14:40:00 prod-server-01 sshd[10543]: Failed password for invalid user backup from 185.114.116.177 port 45398 ssh2
+Jan 15 14:44:00 prod-server-01 sshd[4368]: Failed password for admin from 192.168.1.32 port 52349 ssh2
+Jan 15 14:44:08 prod-server-01 sshd[26562]: Accepted password for admin from 192.168.1.32 port 52349 ssh2
+Jan 15 14:45:02 prod-server-01 sshd[20108]: Failed password for invalid user guest from 198.51.100.23 port 54955 ssh2
+Jan 15 14:45:04 prod-server-01 sshd[21902]: Failed password for invalid user ubuntu from 198.51.100.23 port 47555 ssh2
+Jan 15 14:45:07 prod-server-01 sshd[22851]: Failed password for invalid user guest from 198.51.100.23 port 44183 ssh2
+Jan 15 14:45:08 prod-server-01 sshd[10425]: Failed password for invalid user git from 198.51.100.23 port 47622 ssh2
+Jan 15 14:45:13 prod-server-01 sshd[15474]: Failed password for invalid user test from 198.51.100.23 port 41210 ssh2
+Jan 15 14:45:16 prod-server-01 sshd[21936]: Failed password for invalid user backup from 198.51.100.23 port 44901 ssh2
+Jan 15 14:45:20 prod-server-01 sshd[15969]: Failed password for invalid user jenkins from 198.51.100.23 port 44097 ssh2
+Jan 15 14:45:23 prod-server-01 sshd[28962]: Failed password for invalid user ubuntu from 198.51.100.23 port 46302 ssh2
+Jan 15 14:45:27 prod-server-01 sshd[13496]: Failed password for invalid user admin from 198.51.100.23 port 43886 ssh2
+Jan 15 14:45:32 prod-server-01 sshd[10695]: Failed password for invalid user postgres from 198.51.100.23 port 49417 ssh2
+Jan 15 14:45:35 prod-server-01 sshd[22568]: Failed password for invalid user root from 198.51.100.23 port 53599 ssh2
+Jan 15 14:45:39 prod-server-01 sshd[19544]: Failed password for invalid user oracle from 198.51.100.23 port 40132 ssh2
+Jan 15 14:45:40 prod-server-01 sshd[17276]: Failed password for invalid user backup from 198.51.100.23 port 52208 ssh2
+Jan 15 14:45:43 prod-server-01 sshd[8540]: Failed password for invalid user git from 198.51.100.23 port 53088 ssh2
+Jan 15 14:45:48 prod-server-01 sshd[8176]: Failed password for invalid user git from 198.51.100.23 port 45772 ssh2
+Jan 15 14:45:50 prod-server-01 sshd[23208]: Failed password for invalid user backup from 198.51.100.23 port 44106 ssh2
+Jan 15 14:45:52 prod-server-01 sshd[21560]: Failed password for invalid user deploy from 198.51.100.23 port 41591 ssh2
+Jan 15 14:45:53 prod-server-01 sshd[15444]: Failed password for invalid user oracle from 198.51.100.23 port 52920 ssh2
+Jan 15 14:45:54 prod-server-01 sshd[24997]: Failed password for invalid user backup from 198.51.100.23 port 45977 ssh2
+Jan 15 14:45:56 prod-server-01 sshd[10670]: Failed password for invalid user admin from 198.51.100.23 port 54903 ssh2
+Jan 15 14:45:59 prod-server-01 sshd[6755]: Failed password for invalid user jenkins from 198.51.100.23 port 46807 ssh2
+Jan 15 14:46:01 prod-server-01 sshd[18675]: Failed password for invalid user test from 198.51.100.23 port 52886 ssh2
+Jan 15 14:46:04 prod-server-01 sshd[9930]: Failed password for invalid user mysql from 198.51.100.23 port 48221 ssh2
+Jan 15 14:46:06 prod-server-01 sshd[28023]: Failed password for invalid user oracle from 198.51.100.23 port 54975 ssh2
+Jan 15 14:46:10 prod-server-01 sshd[25463]: Failed password for invalid user git from 198.51.100.23 port 44835 ssh2
+Jan 15 14:46:13 prod-server-01 sshd[16346]: Failed password for invalid user git from 198.51.100.23 port 41886 ssh2
+Jan 15 14:46:14 prod-server-01 sshd[8392]: Failed password for invalid user test from 198.51.100.23 port 52356 ssh2
+Jan 15 14:46:18 prod-server-01 sshd[19262]: Failed password for invalid user ftpuser from 198.51.100.23 port 53182 ssh2
+Jan 15 14:46:21 prod-server-01 sshd[13929]: Failed password for invalid user admin from 198.51.100.23 port 52954 ssh2
+Jan 15 14:46:22 prod-server-01 sshd[5049]: Failed password for invalid user oracle from 198.51.100.23 port 48791 ssh2
+Jan 15 14:46:26 prod-server-01 sshd[25543]: Failed password for invalid user postgres from 198.51.100.23 port 51023 ssh2
+Jan 15 14:46:29 prod-server-01 sshd[27948]: Failed password for invalid user backup from 198.51.100.23 port 46242 ssh2
+Jan 15 14:46:32 prod-server-01 sshd[8661]: Failed password for invalid user admin from 198.51.100.23 port 51056 ssh2
+Jan 15 14:46:36 prod-server-01 sshd[29974]: Failed password for invalid user root from 198.51.100.23 port 50150 ssh2
+Jan 15 14:46:41 prod-server-01 sshd[20991]: Failed password for invalid user postgres from 198.51.100.23 port 54995 ssh2
+Jan 15 14:46:43 prod-server-01 sshd[21820]: Failed password for invalid user deploy from 198.51.100.23 port 41035 ssh2
+Jan 15 14:46:47 prod-server-01 sshd[22274]: Failed password for invalid user jenkins from 198.51.100.23 port 44951 ssh2
+Jan 15 14:46:51 prod-server-01 sshd[2485]: Failed password for invalid user admin from 198.51.100.23 port 42290 ssh2
+Jan 15 14:46:52 prod-server-01 sshd[4805]: Failed password for invalid user oracle from 198.51.100.23 port 48071 ssh2
+Jan 15 14:46:53 prod-server-01 sshd[18614]: Failed password for invalid user ubuntu from 198.51.100.23 port 54536 ssh2
+Jan 15 14:46:55 prod-server-01 sshd[13157]: Failed password for invalid user www-data from 198.51.100.23 port 47432 ssh2
+Jan 15 14:47:00 prod-server-01 sshd[25322]: Failed password for invalid user www-data from 198.51.100.23 port 49622 ssh2
+Jan 15 14:47:02 prod-server-01 sshd[4244]: Failed password for invalid user www-data from 198.51.100.23 port 50730 ssh2
+Jan 15 14:47:06 prod-server-01 sshd[10166]: Failed password for invalid user backup from 198.51.100.23 port 46686 ssh2
+Jan 15 14:47:07 prod-server-01 sshd[8119]: Failed password for invalid user jenkins from 198.51.100.23 port 46070 ssh2
+Jan 15 14:47:11 prod-server-01 sshd[29031]: Failed password for invalid user guest from 198.51.100.23 port 43868 ssh2
+Jan 15 14:47:14 prod-server-01 sshd[13036]: Failed password for invalid user admin from 198.51.100.23 port 51234 ssh2
+Jan 15 14:47:19 prod-server-01 sshd[2984]: Failed password for invalid user deploy from 198.51.100.23 port 45876 ssh2
+Jan 15 14:47:23 prod-server-01 sshd[5002]: Failed password for invalid user oracle from 198.51.100.23 port 43109 ssh2
+Jan 15 14:47:27 prod-server-01 sshd[7950]: Failed password for invalid user admin from 198.51.100.23 port 50858 ssh2
+Jan 15 14:47:32 prod-server-01 sshd[26781]: Failed password for invalid user root from 198.51.100.23 port 40828 ssh2
+Jan 15 14:47:35 prod-server-01 sshd[26787]: Failed password for invalid user ubuntu from 198.51.100.23 port 42063 ssh2
+Jan 15 14:47:40 prod-server-01 sshd[28191]: Failed password for invalid user ubuntu from 198.51.100.23 port 41124 ssh2
+Jan 15 14:47:45 prod-server-01 sshd[8076]: Failed password for invalid user ubuntu from 198.51.100.23 port 49607 ssh2
+Jan 15 14:47:47 prod-server-01 sshd[5835]: Failed password for invalid user postgres from 198.51.100.23 port 52687 ssh2
+Jan 15 14:57:00 prod-server-01 sshd[29167]: Failed password for invalid user oracle from 185.69.74.181 port 53035 ssh2
+Jan 15 15:04:00 prod-server-01 sshd[27210]: Accepted password for admin from 192.168.1.36 port 37757 ssh2
+Jan 15 15:12:00 prod-server-01 sshd[11885]: Accepted password for ubuntu from 192.168.1.36 port 35877 ssh2
+Jan 15 15:28:00 prod-server-01 sshd[23979]: Failed password for admin from 192.168.1.52 port 38742 ssh2
+Jan 15 15:28:04 prod-server-01 sshd[13535]: Accepted password for admin from 192.168.1.52 port 38742 ssh2
+Jan 15 15:32:00 prod-server-01 sshd[16083]: Accepted password for admin from 192.168.1.40 port 36539 ssh2
+Jan 15 15:41:00 prod-server-01 sshd[26927]: Failed password for invalid user oracle from 185.28.176.60 port 55815 ssh2
+Jan 15 15:46:00 prod-server-01 sshd[7328]: Failed password for admin from 192.168.1.29 port 37304 ssh2
+Jan 15 15:46:09 prod-server-01 sshd[11756]: Accepted password for admin from 192.168.1.29 port 37304 ssh2
+Jan 15 15:57:00 prod-server-01 sshd[14096]: Accepted password for deploy from 192.168.1.14 port 41506 ssh2
+Jan 15 16:21:00 prod-server-01 sshd[9559]: Failed password for deploy from 192.168.1.44 port 30904 ssh2
+Jan 15 16:21:05 prod-server-01 sshd[20024]: Accepted password for deploy from 192.168.1.44 port 30904 ssh2
+Jan 15 16:32:00 prod-server-01 sshd[24872]: Accepted password for ubuntu from 192.168.1.12 port 49548 ssh2
+Jan 15 16:36:00 prod-server-01 sshd[4760]: Failed password for invalid user ubuntu from 185.160.170.206 port 43930 ssh2
+Jan 15 16:45:00 prod-server-01 sshd[7228]: Accepted password for ubuntu from 192.168.1.37 port 42622 ssh2
+Jan 15 16:56:00 prod-server-01 sshd[27427]: Accepted password for backup from 192.168.1.12 port 30055 ssh2
+Jan 15 17:16:00 prod-server-01 sshd[22765]: Accepted password for admin from 192.168.1.53 port 41934 ssh2
+Jan 15 17:25:00 prod-server-01 sshd[5660]: Failed password for invalid user oracle from 185.67.166.39 port 57087 ssh2
+Jan 15 17:29:00 prod-server-01 sshd[24584]: Accepted password for deploy from 192.168.1.49 port 51737 ssh2
+Jan 15 17:41:00 prod-server-01 sshd[14185]: Accepted password for deploy from 192.168.1.42 port 51852 ssh2
+Jan 15 17:44:00 prod-server-01 sshd[25541]: Failed password for invalid user oracle from 185.25.43.203 port 49498 ssh2
+Jan 15 18:06:00 prod-server-01 sshd[13423]: Accepted password for admin from 192.168.1.28 port 36286 ssh2
+Jan 15 18:30:00 prod-server-01 sshd[14306]: Accepted password for admin from 192.168.1.57 port 50169 ssh2
+Jan 15 18:35:00 prod-server-01 sshd[10964]: Failed password for invalid user guest from 185.83.113.32 port 52566 ssh2
+Jan 15 18:50:00 prod-server-01 sshd[26747]: Failed password for deploy from 192.168.1.10 port 39401 ssh2
+Jan 15 18:50:12 prod-server-01 sshd[20879]: Accepted password for deploy from 192.168.1.10 port 39401 ssh2
+Jan 15 19:00:03 prod-server-01 sshd[19752]: Failed password for admin from 45.27.89.62 port 53154 ssh2
+Jan 15 19:00:04 prod-server-01 sshd[27344]: Failed password for root from 45.137.95.237 port 45913 ssh2
+Jan 15 19:00:05 prod-server-01 sshd[26131]: Failed password for admin from 45.26.184.199 port 41907 ssh2
+Jan 15 19:00:05 prod-server-01 sshd[19686]: Failed password for admin from 45.237.103.191 port 36676 ssh2
+Jan 15 19:00:06 prod-server-01 sshd[29316]: Failed password for admin from 45.74.10.193 port 47587 ssh2
+Jan 15 19:00:06 prod-server-01 sshd[17216]: Failed password for root from 45.94.70.32 port 44219 ssh2
+Jan 15 19:00:06 prod-server-01 sshd[11823]: Failed password for root from 45.113.94.132 port 48543 ssh2
+Jan 15 19:00:08 prod-server-01 sshd[28897]: Failed password for admin from 45.172.100.252 port 44828 ssh2
+Jan 15 19:00:08 prod-server-01 sshd[24492]: Failed password for admin from 45.197.169.161 port 48046 ssh2
+Jan 15 19:00:11 prod-server-01 sshd[24250]: Failed password for admin from 45.172.100.252 port 46384 ssh2
+Jan 15 19:00:12 prod-server-01 sshd[27047]: Failed password for admin from 45.108.87.250 port 47228 ssh2
+Jan 15 19:00:12 prod-server-01 sshd[19033]: Failed password for root from 45.215.192.174 port 35169 ssh2
+Jan 15 19:00:15 prod-server-01 sshd[8757]: Failed password for root from 45.14.92.202 port 39550 ssh2
+Jan 15 19:00:17 prod-server-01 sshd[6657]: Failed password for root from 45.233.121.12 port 49812 ssh2
+Jan 15 19:00:17 prod-server-01 sshd[8840]: Failed password for root from 45.29.172.164 port 54229 ssh2
+Jan 15 19:00:19 prod-server-01 sshd[14447]: Failed password for admin from 45.179.76.79 port 41681 ssh2
+Jan 15 19:00:20 prod-server-01 sshd[20455]: Failed password for admin from 45.215.22.187 port 44805 ssh2
+Jan 15 19:00:21 prod-server-01 sshd[24243]: Failed password for root from 45.174.45.213 port 45572 ssh2
+Jan 15 19:00:21 prod-server-01 sshd[27924]: Failed password for admin from 45.149.76.83 port 39842 ssh2
+Jan 15 19:00:23 prod-server-01 sshd[13680]: Failed password for admin from 45.211.254.130 port 51965 ssh2
+Jan 15 19:00:23 prod-server-01 sshd[1303]: Failed password for admin from 45.18.33.18 port 36227 ssh2
+Jan 15 19:00:24 prod-server-01 sshd[11279]: Failed password for root from 45.36.21.84 port 49451 ssh2
+Jan 15 19:00:28 prod-server-01 sshd[10307]: Failed password for admin from 45.174.45.213 port 52003 ssh2
+Jan 15 19:00:31 prod-server-01 sshd[25106]: Failed password for root from 45.211.254.130 port 35849 ssh2
+Jan 15 19:00:31 prod-server-01 sshd[19929]: Failed password for root from 45.175.49.74 port 45729 ssh2
+Jan 15 19:00:31 prod-server-01 sshd[8394]: Failed password for root from 45.29.172.164 port 52401 ssh2
+Jan 15 19:00:32 prod-server-01 sshd[9993]: Failed password for root from 45.209.176.119 port 53049 ssh2
+Jan 15 19:00:33 prod-server-01 sshd[8031]: Failed password for admin from 45.151.6.100 port 49623 ssh2
+Jan 15 19:00:33 prod-server-01 sshd[20120]: Failed password for root from 45.164.211.47 port 36682 ssh2
+Jan 15 19:00:35 prod-server-01 sshd[10752]: Failed password for admin from 45.123.90.115 port 42368 ssh2
+Jan 15 19:00:36 prod-server-01 sshd[23171]: Failed password for root from 45.243.91.158 port 53791 ssh2
+Jan 15 19:00:36 prod-server-01 sshd[15495]: Failed password for root from 45.121.71.164 port 46349 ssh2
+Jan 15 19:00:36 prod-server-01 sshd[22374]: Failed password for root from 45.50.244.8 port 37931 ssh2
+Jan 15 19:00:38 prod-server-01 sshd[10324]: Failed password for root from 45.18.33.18 port 45978 ssh2
+Jan 15 19:00:40 prod-server-01 sshd[5014]: Failed password for root from 45.218.140.122 port 50285 ssh2
+Jan 15 19:00:42 prod-server-01 sshd[22243]: Failed password for root from 45.103.93.99 port 50037 ssh2
+Jan 15 19:00:43 prod-server-01 sshd[10823]: Failed password for admin from 45.215.22.187 port 53445 ssh2
+Jan 15 19:00:43 prod-server-01 sshd[23098]: Failed password for admin from 45.155.9.155 port 53605 ssh2
+Jan 15 19:00:46 prod-server-01 sshd[13659]: Failed password for admin from 45.122.230.245 port 37409 ssh2
+Jan 15 19:00:47 prod-server-01 sshd[5252]: Failed password for admin from 45.27.89.62 port 53076 ssh2
+Jan 15 19:00:57 prod-server-01 sshd[12289]: Failed password for admin from 45.198.194.86 port 51952 ssh2
+Jan 15 19:00:57 prod-server-01 sshd[4172]: Failed password for root from 45.74.10.193 port 39616 ssh2
+Jan 15 19:00:58 prod-server-01 sshd[12609]: Failed password for admin from 45.119.43.177 port 52900 ssh2
+Jan 15 19:01:01 prod-server-01 sshd[12147]: Failed password for admin from 45.90.239.80 port 41685 ssh2
+Jan 15 19:01:01 prod-server-01 sshd[27063]: Failed password for admin from 45.20.187.223 port 53366 ssh2
+Jan 15 19:01:01 prod-server-01 sshd[11524]: Failed password for root from 45.50.244.8 port 44412 ssh2
+Jan 15 19:01:03 prod-server-01 sshd[29805]: Failed password for admin from 45.101.221.200 port 51343 ssh2
+Jan 15 19:01:03 prod-server-01 sshd[13885]: Failed password for root from 45.22.222.168 port 37950 ssh2
+Jan 15 19:01:04 prod-server-01 sshd[8049]: Failed password for admin from 45.22.222.168 port 42888 ssh2
+Jan 15 19:01:04 prod-server-01 sshd[24126]: Failed password for admin from 45.179.76.79 port 37040 ssh2
+Jan 15 19:01:04 prod-server-01 sshd[7318]: Failed password for admin from 45.70.200.166 port 43940 ssh2
+Jan 15 19:01:06 prod-server-01 sshd[20865]: Failed password for admin from 45.214.133.69 port 39880 ssh2
+Jan 15 19:01:06 prod-server-01 sshd[11651]: Failed password for root from 45.124.155.184 port 53379 ssh2
+Jan 15 19:01:07 prod-server-01 sshd[11301]: Failed password for admin from 45.144.140.130 port 48042 ssh2
+Jan 15 19:01:07 prod-server-01 sshd[27979]: Failed password for admin from 45.36.198.149 port 48416 ssh2
+Jan 15 19:01:07 prod-server-01 sshd[6674]: Failed password for admin from 45.119.43.177 port 45281 ssh2
+Jan 15 19:01:08 prod-server-01 sshd[14693]: Failed password for root from 45.46.218.156 port 40736 ssh2
+Jan 15 19:01:09 prod-server-01 sshd[16825]: Failed password for admin from 45.127.10.76 port 44899 ssh2
+Jan 15 19:01:09 prod-server-01 sshd[27816]: Failed password for admin from 45.243.91.158 port 47928 ssh2
+Jan 15 19:01:11 prod-server-01 sshd[7522]: Failed password for admin from 45.57.128.178 port 39727 ssh2
+Jan 15 19:01:13 prod-server-01 sshd[11388]: Failed password for root from 45.36.198.149 port 39106 ssh2
+Jan 15 19:01:15 prod-server-01 sshd[22585]: Failed password for root from 45.56.208.35 port 40609 ssh2
+Jan 15 19:01:16 prod-server-01 sshd[18586]: Failed password for admin from 45.94.70.32 port 44363 ssh2
+Jan 15 19:01:17 prod-server-01 sshd[29229]: Failed password for root from 45.90.239.80 port 45242 ssh2
+Jan 15 19:01:17 prod-server-01 sshd[2319]: Failed password for admin from 45.57.128.178 port 51386 ssh2
+Jan 15 19:01:18 prod-server-01 sshd[9077]: Failed password for admin from 45.123.90.115 port 41300 ssh2
+Jan 15 19:01:19 prod-server-01 sshd[21550]: Failed password for root from 45.127.10.76 port 51319 ssh2
+Jan 15 19:01:20 prod-server-01 sshd[4061]: Failed password for admin from 45.188.123.162 port 52481 ssh2
+Jan 15 19:01:22 prod-server-01 sshd[28887]: Failed password for admin from 45.70.200.166 port 39397 ssh2
+Jan 15 19:01:26 prod-server-01 sshd[13190]: Failed password for admin from 45.102.18.245 port 47155 ssh2
+Jan 15 19:01:26 prod-server-01 sshd[20126]: Failed password for root from 45.118.21.111 port 48649 ssh2
+Jan 15 19:01:27 prod-server-01 sshd[19761]: Failed password for root from 45.149.76.83 port 36034 ssh2
+Jan 15 19:01:28 prod-server-01 sshd[5018]: Failed password for admin from 45.233.121.12 port 41559 ssh2
+Jan 15 19:01:28 prod-server-01 sshd[15404]: Failed password for root from 45.61.227.11 port 40179 ssh2
+Jan 15 19:01:30 prod-server-01 sshd[11388]: Failed password for root from 45.20.187.223 port 51023 ssh2
+Jan 15 19:01:31 prod-server-01 sshd[17670]: Failed password for root from 45.105.65.192 port 46845 ssh2
+Jan 15 19:01:31 prod-server-01 sshd[25137]: Failed password for root from 45.155.9.155 port 35461 ssh2
+Jan 15 19:01:32 prod-server-01 sshd[26005]: Failed password for admin from 45.175.49.74 port 41220 ssh2
+Jan 15 19:01:33 prod-server-01 sshd[5284]: Failed password for admin from 45.141.102.254 port 48065 ssh2
+Jan 15 19:01:33 prod-server-01 sshd[12991]: Failed password for admin from 45.237.103.191 port 48213 ssh2
+Jan 15 19:01:35 prod-server-01 sshd[7621]: Failed password for admin from 45.212.243.15 port 42011 ssh2
+Jan 15 19:01:37 prod-server-01 sshd[5511]: Failed password for root from 45.144.140.130 port 53806 ssh2
+Jan 15 19:01:37 prod-server-01 sshd[19404]: Failed password for admin from 45.141.102.254 port 51874 ssh2
+Jan 15 19:01:37 prod-server-01 sshd[5216]: Failed password for admin from 45.108.87.250 port 38893 ssh2
+Jan 15 19:01:38 prod-server-01 sshd[2378]: Failed password for root from 45.121.71.164 port 44517 ssh2
+Jan 15 19:01:41 prod-server-01 sshd[16551]: Failed password for root from 45.164.211.47 port 54559 ssh2
+Jan 15 19:01:43 prod-server-01 sshd[15861]: Failed password for admin from 45.61.12.203 port 44746 ssh2
+Jan 15 19:01:44 prod-server-01 sshd[11854]: Failed password for root from 45.118.21.111 port 47070 ssh2
+Jan 15 19:01:45 prod-server-01 sshd[23812]: Failed password for admin from 45.212.243.15 port 53416 ssh2
+Jan 15 19:01:46 prod-server-01 sshd[6014]: Failed password for root from 45.149.87.209 port 51977 ssh2
+Jan 15 19:01:47 prod-server-01 sshd[3661]: Failed password for root from 45.26.184.199 port 35929 ssh2
+Jan 15 19:01:48 prod-server-01 sshd[5388]: Failed password for root from 45.214.95.112 port 49120 ssh2
+Jan 15 19:01:52 prod-server-01 sshd[15176]: Failed password for root from 45.44.12.91 port 39228 ssh2
+Jan 15 19:01:54 prod-server-01 sshd[21089]: Failed password for root from 45.214.133.69 port 45746 ssh2
+Jan 15 19:01:58 prod-server-01 sshd[22393]: Failed password for root from 45.215.192.174 port 48333 ssh2
+Jan 15 19:01:59 prod-server-01 sshd[26819]: Failed password for root from 45.183.201.113 port 48008 ssh2
+Jan 15 19:13:00 prod-server-01 sshd[8002]: Accepted password for backup from 192.168.1.30 port 44476 ssh2
+Jan 15 19:32:00 prod-server-01 sshd[17890]: Failed password for admin from 192.168.1.40 port 51589 ssh2
+Jan 15 19:32:13 prod-server-01 sshd[21740]: Accepted password for admin from 192.168.1.40 port 51589 ssh2
+Jan 15 19:34:00 prod-server-01 sshd[17180]: Failed password for invalid user mysql from 185.113.242.70 port 47694 ssh2
+Jan 15 19:54:00 prod-server-01 sshd[8696]: Accepted password for ubuntu from 192.168.1.31 port 56818 ssh2
+Jan 15 20:17:00 prod-server-01 sshd[11561]: Failed password for invalid user www-data from 185.30.154.11 port 54069 ssh2
+Jan 15 20:18:00 prod-server-01 sshd[1800]: Failed password for admin from 192.168.1.29 port 56429 ssh2
+Jan 15 20:18:03 prod-server-01 sshd[9023]: Accepted password for admin from 192.168.1.29 port 56429 ssh2
+Jan 15 20:36:00 prod-server-01 sshd[21636]: Accepted password for ubuntu from 192.168.1.49 port 44923 ssh2
+Jan 15 20:57:00 prod-server-01 sshd[5835]: Accepted password for backup from 192.168.1.22 port 46199 ssh2
+Jan 15 21:10:00 prod-server-01 sshd[28392]: Failed password for invalid user ubuntu from 185.74.7.24 port 52095 ssh2
+Jan 15 21:20:00 prod-server-01 sshd[26232]: Accepted password for ubuntu from 192.168.1.54 port 59250 ssh2
+Jan 15 21:26:00 prod-server-01 sshd[23803]: Failed password for backup from 192.168.1.59 port 37170 ssh2
+Jan 15 21:26:11 prod-server-01 sshd[16222]: Accepted password for backup from 192.168.1.59 port 37170 ssh2
+Jan 15 21:30:00 prod-server-01 sshd[5369]: Failed password for admin from 192.168.1.45 port 57798 ssh2
+Jan 15 21:30:15 prod-server-01 sshd[16225]: Accepted password for admin from 192.168.1.45 port 57798 ssh2
+Jan 15 21:54:00 prod-server-01 sshd[21075]: Accepted password for deploy from 192.168.1.43 port 54748 ssh2
+Jan 15 22:01:00 prod-server-01 sshd[27916]: Failed password for invalid user git from 185.160.244.6 port 52029 ssh2
+Jan 15 22:05:05 prod-server-01 sshd[29128]: Failed password for invalid user root from 203.0.113.150 port 44542 ssh2
+Jan 15 22:05:07 prod-server-01 sshd[9213]: Failed password for invalid user test from 203.0.113.150 port 48850 ssh2
+Jan 15 22:05:09 prod-server-01 sshd[29391]: Failed password for invalid user admin from 203.0.113.150 port 50830 ssh2
+Jan 15 22:05:10 prod-server-01 sshd[12738]: Failed password for invalid user test from 203.0.113.150 port 40243 ssh2
+Jan 15 22:05:12 prod-server-01 sshd[1517]: Failed password for invalid user backup from 203.0.113.150 port 45304 ssh2
+Jan 15 22:05:14 prod-server-01 sshd[5153]: Failed password for invalid user oracle from 203.0.113.150 port 40858 ssh2
+Jan 15 22:05:18 prod-server-01 sshd[25433]: Failed password for invalid user mysql from 203.0.113.150 port 41862 ssh2
+Jan 15 22:05:19 prod-server-01 sshd[26494]: Failed password for invalid user guest from 203.0.113.150 port 47344 ssh2
+Jan 15 22:05:22 prod-server-01 sshd[4573]: Failed password for invalid user mysql from 203.0.113.150 port 49726 ssh2
+Jan 15 22:05:26 prod-server-01 sshd[21155]: Failed password for invalid user mysql from 203.0.113.150 port 43629 ssh2
+Jan 15 22:05:27 prod-server-01 sshd[29409]: Failed password for invalid user jenkins from 203.0.113.150 port 52832 ssh2
+Jan 15 22:05:32 prod-server-01 sshd[22080]: Failed password for invalid user oracle from 203.0.113.150 port 47504 ssh2
+Jan 15 22:05:33 prod-server-01 sshd[28764]: Failed password for invalid user root from 203.0.113.150 port 47847 ssh2
+Jan 15 22:05:37 prod-server-01 sshd[4537]: Failed password for invalid user www-data from 203.0.113.150 port 51241 ssh2
+Jan 15 22:05:41 prod-server-01 sshd[15534]: Failed password for invalid user jenkins from 203.0.113.150 port 54904 ssh2
+Jan 15 22:05:42 prod-server-01 sshd[20932]: Failed password for invalid user admin from 203.0.113.150 port 45277 ssh2
+Jan 15 22:05:44 prod-server-01 sshd[10011]: Failed password for invalid user admin from 203.0.113.150 port 42067 ssh2
+Jan 15 22:05:49 prod-server-01 sshd[18968]: Failed password for invalid user deploy from 203.0.113.150 port 49590 ssh2
+Jan 15 22:05:52 prod-server-01 sshd[18385]: Failed password for invalid user www-data from 203.0.113.150 port 49787 ssh2
+Jan 15 22:05:55 prod-server-01 sshd[20838]: Failed password for invalid user guest from 203.0.113.150 port 48282 ssh2
+Jan 15 22:05:59 prod-server-01 sshd[23995]: Failed password for invalid user admin from 203.0.113.150 port 52994 ssh2
+Jan 15 22:06:00 prod-server-01 sshd[22329]: Failed password for invalid user ftpuser from 203.0.113.150 port 50726 ssh2
+Jan 15 22:06:05 prod-server-01 sshd[8045]: Failed password for invalid user jenkins from 203.0.113.150 port 54180 ssh2
+Jan 15 22:06:09 prod-server-01 sshd[8487]: Failed password for invalid user guest from 203.0.113.150 port 54550 ssh2
+Jan 15 22:06:13 prod-server-01 sshd[15860]: Failed password for invalid user postgres from 203.0.113.150 port 53556 ssh2
+Jan 15 22:06:17 prod-server-01 sshd[4115]: Failed password for invalid user www-data from 203.0.113.150 port 51953 ssh2
+Jan 15 22:06:20 prod-server-01 sshd[22794]: Failed password for invalid user www-data from 203.0.113.150 port 45120 ssh2
+Jan 15 22:06:23 prod-server-01 sshd[23505]: Failed password for invalid user postgres from 203.0.113.150 port 42500 ssh2
+Jan 15 22:06:27 prod-server-01 sshd[28255]: Failed password for invalid user admin from 203.0.113.150 port 41494 ssh2
+Jan 15 22:06:28 prod-server-01 sshd[4164]: Failed password for invalid user admin from 203.0.113.150 port 47075 ssh2
+Jan 15 22:13:00 prod-server-01 sshd[29229]: Failed password for backup from 192.168.1.37 port 59399 ssh2
+Jan 15 22:13:10 prod-server-01 sshd[15747]: Accepted password for backup from 192.168.1.37 port 59399 ssh2
+Jan 15 22:24:00 prod-server-01 sshd[26094]: Accepted password for admin from 192.168.1.58 port 57520 ssh2
+Jan 15 22:33:00 prod-server-01 sshd[16417]: Failed password for invalid user git from 185.157.11.196 port 35740 ssh2
+Jan 15 22:43:00 prod-server-01 sshd[24381]: Accepted password for admin from 192.168.1.41 port 38998 ssh2
+Jan 15 22:55:00 prod-server-01 sshd[18699]: Accepted password for deploy from 192.168.1.25 port 41005 ssh2
+Jan 15 23:00:00 prod-server-01 sshd[6007]: Accepted password for admin from 192.168.1.18 port 37577 ssh2
+Jan 15 23:21:00 prod-server-01 sshd[20180]: Failed password for invalid user oracle from 185.176.114.235 port 35947 ssh2
+Jan 15 23:25:00 prod-server-01 sshd[18780]: Accepted password for ubuntu from 192.168.1.23 port 43594 ssh2
+Jan 15 23:42:00 prod-server-01 sshd[13762]: Accepted password for ubuntu from 192.168.1.36 port 36777 ssh2
+Jan 16 00:03:00 prod-server-01 sshd[19864]: Accepted password for ubuntu from 192.168.1.54 port 58073 ssh2
+Jan 16 00:03:00 prod-server-01 sshd[12401]: Failed password for invalid user admin from 185.172.209.126 port 45401 ssh2
+Jan 16 00:18:00 prod-server-01 sshd[13779]: Accepted password for ubuntu from 192.168.1.40 port 41526 ssh2
+Jan 16 00:34:00 prod-server-01 sshd[15281]: Failed password for admin from 192.168.1.44 port 45998 ssh2
+Jan 16 00:34:10 prod-server-01 sshd[1951]: Accepted password for admin from 192.168.1.44 port 45998 ssh2
+Jan 16 00:44:00 prod-server-01 sshd[6269]: Failed password for invalid user admin from 185.95.83.172 port 58106 ssh2
+Jan 16 00:49:00 prod-server-01 sshd[16315]: Failed password for backup from 192.168.1.31 port 53729 ssh2
+Jan 16 00:49:05 prod-server-01 sshd[21390]: Accepted password for backup from 192.168.1.31 port 53729 ssh2
+Jan 16 01:09:00 prod-server-01 sshd[1888]: Accepted password for backup from 192.168.1.11 port 49395 ssh2
+Jan 16 01:14:00 prod-server-01 sshd[6954]: Accepted password for backup from 192.168.1.51 port 34446 ssh2
+Jan 16 01:18:00 prod-server-01 sshd[11710]: Failed password for backup from 192.168.1.26 port 40726 ssh2
+Jan 16 01:18:08 prod-server-01 sshd[25943]: Accepted password for backup from 192.168.1.26 port 40726 ssh2
+Jan 16 01:20:00 prod-server-01 sshd[14122]: Failed password for invalid user oracle from 185.115.178.127 port 51711 ssh2
+Jan 16 01:33:00 prod-server-01 sshd[16411]: Accepted password for backup from 192.168.1.27 port 38266 ssh2
+Jan 16 01:36:00 prod-server-01 sshd[3248]: Failed password for ubuntu from 192.168.1.57 port 41467 ssh2
+Jan 16 01:36:15 prod-server-01 sshd[22356]: Accepted password for ubuntu from 192.168.1.57 port 41467 ssh2
+Jan 16 01:40:00 prod-server-01 sshd[1667]: Failed password for ubuntu from 192.168.1.58 port 38102 ssh2
+Jan 16 01:40:12 prod-server-01 sshd[5993]: Accepted password for ubuntu from 192.168.1.58 port 38102 ssh2
+Jan 16 01:50:00 prod-server-01 sshd[8142]: Failed password for backup from 192.168.1.18 port 51936 ssh2
+Jan 16 01:50:10 prod-server-01 sshd[23920]: Accepted password for backup from 192.168.1.18 port 51936 ssh2
+Jan 16 02:01:00 prod-server-01 sshd[25508]: Accepted password for deploy from 192.168.1.59 port 35498 ssh2
+Jan 16 02:10:00 prod-server-01 sshd[11593]: Failed password for invalid user postgres from 185.19.117.23 port 38270 ssh2
+Jan 16 02:26:00 prod-server-01 sshd[1841]: Failed password for admin from 192.168.1.17 port 40192 ssh2
+Jan 16 02:26:07 prod-server-01 sshd[19867]: Accepted password for admin from 192.168.1.17 port 40192 ssh2
+Jan 16 02:32:00 prod-server-01 sshd[1037]: Failed password for invalid user mysql from 185.207.104.222 port 57031 ssh2
+Jan 16 02:50:00 prod-server-01 sshd[20401]: Failed password for backup from 192.168.1.34 port 53429 ssh2
+Jan 16 02:50:14 prod-server-01 sshd[28216]: Accepted password for backup from 192.168.1.34 port 53429 ssh2
+Jan 16 03:13:00 prod-server-01 sshd[28862]: Accepted password for ubuntu from 192.168.1.25 port 52845 ssh2
+Jan 16 03:29:00 prod-server-01 sshd[7146]: Failed password for invalid user www-data from 185.232.139.119 port 31776 ssh2
+Jan 16 03:37:00 prod-server-01 sshd[26645]: Accepted password for ubuntu from 192.168.1.48 port 56090 ssh2
+Jan 16 03:41:00 prod-server-01 sshd[17579]: Accepted password for backup from 192.168.1.32 port 51676 ssh2
+Jan 16 04:04:00 prod-server-01 sshd[17062]: Accepted password for ubuntu from 192.168.1.31 port 57838 ssh2
+Jan 16 04:10:00 prod-server-01 sshd[16064]: Accepted password for deploy from 192.168.1.37 port 50826 ssh2
+Jan 16 04:17:00 prod-server-01 sshd[15484]: Failed password for invalid user guest from 185.102.160.194 port 50493 ssh2
+Jan 16 04:35:00 prod-server-01 sshd[22314]: Accepted password for backup from 192.168.1.19 port 35771 ssh2
+Jan 16 04:35:00 prod-server-01 sshd[15356]: Failed password for invalid user test from 185.62.69.141 port 39438 ssh2
+Jan 16 04:46:00 prod-server-01 sshd[24954]: Accepted password for backup from 192.168.1.49 port 45232 ssh2
+Jan 16 05:07:00 prod-server-01 sshd[3839]: Failed password for deploy from 192.168.1.27 port 57908 ssh2
+Jan 16 05:07:07 prod-server-01 sshd[29889]: Accepted password for deploy from 192.168.1.27 port 57908 ssh2
+Jan 16 05:24:00 prod-server-01 sshd[13418]: Accepted password for backup from 192.168.1.25 port 48672 ssh2
+Jan 16 05:34:00 prod-server-01 sshd[27191]: Failed password for invalid user deploy from 185.134.32.8 port 49951 ssh2
+Jan 16 05:37:00 prod-server-01 sshd[16976]: Accepted password for backup from 192.168.1.11 port 57884 ssh2
+Jan 16 05:46:00 prod-server-01 sshd[20534]: Accepted password for deploy from 192.168.1.32 port 41152 ssh2
+Jan 16 06:04:00 prod-server-01 sshd[19096]: Failed password for invalid user mysql from 185.191.41.80 port 30448 ssh2
+Jan 16 06:11:00 prod-server-01 sshd[3805]: Accepted password for ubuntu from 192.168.1.27 port 46928 ssh2
