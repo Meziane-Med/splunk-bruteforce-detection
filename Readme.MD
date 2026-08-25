@@ -274,7 +274,7 @@ This project is licensed under the **MIT License** — free to use, modify, and 
 
 <div align="center">
 
-**Built by Meziane Mohamed** as part of a hands-on cybersecurity learning journey (SOC Analyst track).
+**Built by Meziane Mohamed** as part of a hands-on cybersecurity learning journey.
 
 ⭐ If this project was useful or interesting, consider starring the repo!
 
